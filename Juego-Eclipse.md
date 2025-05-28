@@ -50,24 +50,30 @@ obstáculo. Por ejemplo, una piedra, una caja de madera, etc.
 alguna puerta que esté bloqueando el camino.
 
 ### Reglas y Objetivos
-● Finalidad: El principal objetivo es poder concretar los niveles de forma rápida y con el mejor puntaje posible.
-● Obstáculo Mayor: Como regla fundamental del juego, el sol no podrá pisar el agua ya que éste será eliminado
+- Finalidad: El principal objetivo es poder concretar los niveles de forma rápida y con el mejor puntaje posible.
+- Obstáculo Mayor: Como regla fundamental del juego, el sol no podrá pisar el agua ya que éste será eliminado
 y lo mismo sucederá con la luna al pisar la lava.
 ### Diseño de Niveles y Mapas
-● Cueva
-● Espacio
+- Cueva
+- Espacio
 ### Personajes y Elementos del Juego
 **Personajes**
-● Personajes Jugables: Los jugadores pueden personalizar sus avatares, eligiendo entre diferentes apariencias.
+- Personajes Jugables: Los jugadores pueden personalizar sus avatares, eligiendo entre diferentes apariencias.
 ### Elementos del Juego
 **Ítems Recogibles**
-● Estrellas: Se recogen para ganar puntos.
+- Estrellas: Se recogen para ganar puntos.
 
 ### Recursos
-● Cajón de madera: Es un elemento que puede ser utilizado como apoyo para subir a alguna plataforma.
-● Piedra: Es un elemento que puede ser utilizado como obstáculo o como ayuda dentro del nivel.
-● Agua: Recurso que sólo puede ser traspasado por la luna.
-● Lava: Recurso que sólo puede ser traspasado por el sol.
-● Puerta: Es una traba que presenta el mapa que se puede abrir con el botón y/o palanca
-● Botón: Un jugador deberá pararse sobre él para activarlo.
-● Palanca: Un jugador tendrá que moverla para activarla o desactivarla..
+- Cajón de madera: Es un elemento que puede ser utilizado como apoyo para subir a alguna plataforma.
+- Piedra: Es un elemento que puede ser utilizado como obstáculo o como ayuda dentro del nivel.
+- Agua: Recurso que sólo puede ser traspasado por la luna.
+- Lava: Recurso que sólo puede ser traspasado por el sol.
+- Puerta: Es una traba que presenta el mapa que se puede abrir con el botón y/o palanca
+- Botón: Un jugador deberá pararse sobre él para activarlo.
+- Palanca: Un jugador tendrá que moverla para activarla o desactivarla.
+
+## 3 Aportes
+- Eventos aleatorios: Como cambios en el clima y/o temblores.
+- Modo contrarreloj: Desafíos por tiempo para completar el nivel.
+- Física realista: Piedras que caen, agua que fluye de verdad, etc.
+

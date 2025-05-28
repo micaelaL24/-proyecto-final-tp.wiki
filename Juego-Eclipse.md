@@ -1,4 +1,4 @@
-Welcome to the -proyecto-final-tp wiki!
+Bienvenido! te invitamos a que sepas todo sobre nuestro juego. 
 
 # Propuesta del Proyecto - [Eclipse]
 ## Concepto 
@@ -14,6 +14,15 @@ solo personaje: El Sol la lava y la Luna el agua.
 El objetivo del trabajo es desarrollar un videojuego en red de obstáculos en 2D para PC, inspirado en el estilo del juego
 “Fireboy and Watergirl”, que es un juego en donde los personajes principales deberán recorrer y superar distintos
 escenarios para llegar a la meta final. Este juego será programado en java utilizando eclipse.
+
+El objetivo de este proyecto es fomentar la capacidad de investigar y aprender de forma independiente, poniendo en
+práctica los conocimientos adquiridos durante la cursada para crear un videojuego completo. Se espera que, al finalizar
+el desarrollo, se hayan alcanzado todas las metas planteadas, dando como resultado un videojuego en red que sea
+funcional y visualmente atractivo. A través de este trabajo, podremos aplicar de manera práctica los conceptos de
+programación, desarrollo en red y diseño de videojuegos aprendidos en la materia.
+
+![image](https://github.com/user-attachments/assets/f7854281-d75d-4607-8555-1c73656cedf7)
+
 
 ### Alcance
 El alcance del proyecto involucra la creación del juego en versión multijugador (en red) utilizando las tecnologías

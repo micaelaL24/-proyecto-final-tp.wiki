@@ -77,3 +77,5 @@ y lo mismo sucederá con la luna al pisar la lava.
 - Modo contrarreloj: Desafíos por tiempo para completar el nivel.
 - Física realista: Piedras que caen, agua que fluye de verdad, etc.
 
+## 3 Mecanicas 
+

@@ -77,5 +77,7 @@ y lo mismo sucederá con la luna al pisar la lava.
 - Modo contrarreloj: Desafíos por tiempo para completar el nivel.
 - Física realista: Piedras que caen, agua que fluye de verdad, etc.
 
-## 3 Mecanicas 
-
+## 4 Mecánicas 
+Las mecánicas utilizadas hasta ahora son:
+- El personaje 'Luna' al tocar la lava, muere. Esto es porque 'Luna' solo puede atravesar el agua y 'Sol' solo puede atravesar la lava.
+- El jugador puede recolectar estrellas que serán identificadas en el marcador 

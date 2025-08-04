@@ -81,3 +81,4 @@ y lo mismo sucederá con la luna al pisar la lava.
 Las mecánicas utilizadas hasta ahora son:
 - El personaje 'Luna' al tocar la lava, muere. Esto es porque 'Luna' solo puede atravesar el agua y 'Sol' solo puede atravesar la lava.
 - El jugador puede recolectar estrellas que serán identificadas en el marcador 
+- Al llegar a la meta el jugador pasa de nivel cuando agarra todas las estrellas
